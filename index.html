@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=7">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="Cadastro de usuário dividido em três etapas até sua conclusão.">
+    <meta name="robots" content="index,follow">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <title>Cadastro em Etapas</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <form id="form1">
+            <h3>Cadastre-se</h3>
+            <input type="email" placeholder="E-mail" required>
+            <input type="password" placeholder="Senha" required>
+            <input type="password" placeholder="Confirmar senha" required>
+            <div class="btn-box">
+                <button type="button" id="next1">Continuar</button>
+            </div>
+        </form>
+        <form id="form2">
+            <h3>Redes sociais</h3>
+            <input type="text" placeholder="LinkedIn">
+            <input type="text" placeholder="Github">
+            <input type="text" placeholder="Instagram">
+            <div class="btn-box">
+                <button type="button" id="back1">Voltar</button>
+                <button type="button" id="next2">Continuar</button>
+            </div>
+        </form>
+        <form id="form3">
+            <h3>Sobre você</h3>
+            <input type="text" placeholder="Nome" required>
+            <input type="text" placeholder="Sobrenome" required>
+            <input type="text" placeholder="Telefone celular" required>
+            <div class="btn-box">
+                <button type="button" id="back2">Voltar</button>
+                <button type="button">Concluir</button>
+            </div>
+        </form>
+        <div class="step-row">
+            <div id="progress"></div>
+            <div class="step-col"><small>1ª etapa</small></div>
+            <div class="step-col"><small>2ª etapa</small></div>
+            <div class="step-col"><small>3ª etapa</small></div>
+        </div>
+    </div>
+</body>
+</html>
